@@ -51,7 +51,7 @@ function StarRating({ count }: { count: number }) {
 
 export default function Bestsellers() {
   return (
-    <section className="py-10 bg-white">
+    <section className="py-10 bg-[#FFF5F5]">
       <div className="max-w-6xl mx-auto px-6">
         {/* Header */}
         <h2 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">

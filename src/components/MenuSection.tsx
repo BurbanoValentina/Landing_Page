@@ -36,7 +36,7 @@ const GridIcon = () => (
 
 export default function MenuSection() {
   return (
-    <div className="bg-white py-8">
+    <div className="bg-[#FFF5F5] py-8">
       <div className="max-w-6xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-center gap-6">
           {/* Left: title + filter icons */}
